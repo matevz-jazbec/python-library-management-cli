@@ -28,7 +28,9 @@ python3 library_management_cli.py
 
 ## Try it out
 
-Enter `1` for City Library, then `2` to see which books are on loan and who borrowed them. Press Enter after each choice. Enter `0` to exit.
+For a quick example, enter `1` to select City Library. In the main menu, enter `2` to see which books are on loan and who borrowed them. Press Enter after each choice.
+
+You can try other actions from the main menu, such as adding a book or switching libraries. Enter `0` to exit.
 
 Changes to books and loans are saved directly to the selected library’s JSON file.
 
