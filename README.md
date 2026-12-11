@@ -22,7 +22,7 @@ On GitHub, click Code → Download ZIP and extract the ZIP file.
 
 Open a terminal in the extracted project folder. Use `python3` on macOS and Linux. On Windows, use `python` instead.
 
-```bash
+```
 python3 library_management_cli.py
 ```
 
