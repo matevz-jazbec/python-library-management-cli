@@ -31,3 +31,7 @@ python3 library_management_cli.py
 For a quick example, enter `1` to select City Library. In the main menu, enter `2` to see which books are on loan and who borrowed them. Press Enter after each choice. You can try other actions from the main menu, such as adding a book or switching libraries. Enter `0` to exit.
 
 Changes to books and loans are saved directly to the selected library’s JSON file. The included JSON files contain sample books and loans. If a library’s file is missing, the library starts empty and the app creates the file when you add the first book.
+
+## Note
+
+I used AI tools to help revise the code and documentation for this project.
