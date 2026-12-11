@@ -32,4 +32,4 @@ Enter `1` for City Library, then `2` to see which books are on loan and who borr
 
 Changes to books and loans are saved directly to the selected library’s JSON file.
 
-[City Library](city_library.json) · [University Library](university_library.json) · [School Library](school_library.json)
+The included JSON files contain sample books and loans. If a library’s file is missing, the library starts empty and the app creates the file when you add the first book.
