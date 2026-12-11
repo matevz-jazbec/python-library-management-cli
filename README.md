@@ -2,16 +2,23 @@
 
 A Python command-line app for managing books and loans across three sample libraries. I built it while learning how to work with classes and store data in JSON files.
 
-## Getting started
+## Features
 
-You only need [Python 3](https://www.python.org/downloads/). No extra packages are required.
+- Browse the catalog and see which books are on loan.
+- Add or delete books and record loans and returns.
+- Switch between City Library, University Library, and School Library.
 
-1. [Download ZIP](https://github.com/matevz-jazbec/python-library-management-cli/archive/refs/heads/main.zip) and extract it.
-2. Open a terminal in the folder containing `library_management_cli.py`. In VS Code, choose **File → Open Folder**, select that folder, then choose **Terminal → New Terminal**.
+## Prerequisites
+
+Python 3. No extra packages are required.
+
+## Download the project
+
+On GitHub, click Code → Download ZIP and extract the ZIP file.
 
 ## Run the application
 
-Run this command in the terminal. On Windows, use `python` instead of `python3`.
+Open a terminal in the extracted project folder. Use `python3` on macOS and Linux. On Windows, use `python` instead.
 
 ```bash
 python3 library_management_cli.py
