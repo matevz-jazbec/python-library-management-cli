@@ -1,49 +1,31 @@
 # Library Management CLI
 
-A simple Python command-line application for managing small library collections.
+A Python command-line app for managing books and loans across three sample libraries. I built it while learning how to work with classes and store data in JSON files.
 
-This project was created as a study project to practice core Python concepts such as classes, methods, lists, dictionaries, user input, file handling, and working with JSON data.
+## Run
 
-## Features
-
-- Display all books in a library
-- Display currently loaned books
-- Lend a book to a user
-- Return a borrowed book
-- Add a new book
-- Delete a book
-- Switch between multiple libraries
-
-## Project Structure
-
-- `library_management_cli.py` - main application file
-- `city_library.json` - sample data for City Library
-- `university_library.json` - sample data for University Library
-- `school_library.json` - sample data for School Library
-
-## Requirements
-
-- Python 3
-
-No external packages are required. The project only uses Python's standard library.
-
-## How to Run
-
-Windows:
-
-```bash
-python library_management_cli.py
-```
-
-macOS / Linux:
+You only need Python 3. Run this command from the project folder (`python` on Windows).
 
 ```bash
 python3 library_management_cli.py
 ```
 
-## Notes
+## Example
 
-- Run the program from the project folder so it can access the JSON files.
-- JSON files are updated when books are added, deleted, loaned, or returned.
-- If a JSON file is missing, the program starts with an empty library and creates the file when data is saved.
-- This project is intentionally simple and focuses on basic Python and CLI logic.
+Choose `1` for City Library, then `2` to see which books are on loan and who borrowed them.
+
+```text
+Options for City Library:
+1. Display all books
+2. Display loaned books
+3. Lend a book
+4. Return a book
+5. Add a book
+6. Delete a book
+7. Change library
+0. Exit program
+```
+
+Changes to books and loans are saved directly to the selected library’s JSON file.
+
+[City Library](city_library.json) · [University Library](university_library.json) · [School Library](school_library.json)
