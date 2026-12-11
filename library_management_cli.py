@@ -155,7 +155,7 @@ def select_library():
         3: ("school_library.json", "School Library"),
     }
 
-    print("=== LIBRARY MANAGEMENT SYSTEM ===")
+    print("\n\n=== LIBRARY MANAGEMENT SYSTEM ===\n\n")
     print("Select a library:")
     print("1. City Library")
     print("2. University Library")
@@ -218,7 +218,7 @@ def main(library):
                 return "change_library"
 
             elif choice == 0:
-                print("\nGoodbye!")
+                print("\nGoodbye!\n")
                 return "exit"
 
             else:
