@@ -1,6 +1,6 @@
 # Library Management CLI
 
-A Python command-line app for managing books and loans across three sample libraries. I built it while learning how to work with classes and store data in JSON files.
+A Python command-line app for managing books and loans across three sample libraries. Each library has its own JSON file. The app reads books and loans from that file and saves changes back to it.
 
 ## Features
 
